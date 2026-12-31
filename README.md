@@ -52,6 +52,7 @@ Whether you need a fully managed cloud solution like **GitHub Actions**, **GitLa
 | **[Bitrise](https://www.bitrise.io/)** 📱 | Mobile DevOps & CI/CD platform optimized for iOS, Android, React Native, and Flutter applications. | **$36/month** (Developer plan starting tier); $229/month (Team plan). | **Hobby Plan: Free forever** for personal projects (30 builds/month, 1 concurrency). 30-day free trial for paid tiers. | **~$100M+ valuation** ($60M+ total funding raised) |
 | **[Buildkite](https://buildkite.com/)** 🪁 | Hybrid CI/CD runner architecture — run build agents on your own infra while managing UI in cloud. | **$30/active-user/month** (Pro plan, includes 2,000 Linux vCPU-mins & 250 managed tests). | **Free plan**: 1 user, 3 concurrent jobs, 1 self-hosted agent, 90-day retention. Includes 30-day All Access trial. | **~$70M+ valuation** (Series B funding raised) |
 | **[Travis CI](https://travis-ci.com/)** 👷 | Pioneer cloud CI/CD service for GitHub and Bitbucket repository automation. | **$15/month** (Usage-based starting plan with 35,000 build credits, 80 concurrent jobs). | **10,000 build credits one-time allotment** for trial. Open source repos receive free credit top-ups upon request. | **Private** (Acquired by Idera Software) |
+| **[Zipline](https://zipline.fast)** 🚡 | Linux runners for GitHub Actions, from 2 to 64 vCPU. | **$0.001/vCPU-minute** ($0.002/min for the 2 vCPU runner), billed by the millisecond. | **12,000 vCPU-minutes/month** on any runner size (6,000 min on 2 vCPU), no card required. | **Private** |
 
 ---
 
